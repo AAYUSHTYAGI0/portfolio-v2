@@ -13,6 +13,7 @@ import {
   Play,
 } from "lucide-react";
 import { motion, MotionConfig, useReducedMotion } from "framer-motion";
+import { Analytics } from "@vercel/analytics/react";
 import { profile, projects, type Project } from "./content";
 import HeroWorkspace from "./components/HeroWorkspace";
 import ContactForm from "./components/ContactForm";
@@ -586,6 +587,7 @@ export default function App() {
             <a href="#home">Back to top ↑</a>
           </div>
         </footer>
+        <Analytics />
       </div>
     </MotionConfig>
   );
